@@ -1,0 +1,41 @@
+{
+ "slug": "ten-video",
+ "title": "Tiêu đề video",
+ "voice": "21c5900a",
+ "speed": 1.0,
+ "takes": 1,
+ "gap": 0.4,
+ "lead": 0.3,
+ "tail": 2.5,
+ "no_break": [
+  "tên riêng",
+  "cụm không ngắt"
+ ],
+ "beats": [
+  {
+   "id": "b01",
+   "text": "Đêm chị tôi sinh con, có một cái đầu người bay lượn trên mái nhà."
+  },
+  {
+   "id": "b02",
+   "text": "Nó không có thân. Chỉ có cái đầu... và một bộ lòng lủng lẳng bên dưới.",
+   "sub": "Nó không có thân. Chỉ có cái đầu, và một bộ lòng lủng lẳng bên dưới.",
+   "pause": 0.9
+  },
+  {
+   "id": "b05",
+   "text": "Chỉ có một dấu hiệu. Quanh cổ, có một vòng đỏ, mảnh như sợi chỉ."
+  },
+  {
+   "id": "b40",
+   "text": "Dưới chăn... không có đầu.",
+   "sub": "Dưới chăn, không có đầu.",
+   "pause": 1.1
+  },
+  {
+   "id": "b54",
+   "text": "có một vòng đỏ... mảnh như sợi chỉ.",
+   "sub": "có một vòng đỏ, mảnh như sợi chỉ."
+  }
+ ]
+}
