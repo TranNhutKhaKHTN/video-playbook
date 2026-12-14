@@ -1,12 +1,26 @@
 ---
 name: motion-video
-description: Tạo video Shorts/Reels/TikTok dọc (1080x1920) kiểu motion graphics, gồm bản đồ lịch sử hoặc giải thích kinh tế đời thường, có nhân vật sticker SVG, giọng đọc VoiceStudio, phụ đề đồng bộ, hiệu ứng âm thanh và thumbnail ở khung đầu. Dùng khi người dùng gửi một kịch bản (thường dạng bảng Thời gian / Hình ảnh / Lời đọc / Mạch nhân quả), hoặc nhờ "làm video", "làm tiếp chủ đề này", "viết kịch bản dễ hiểu rồi làm video", "làm video bản đồ".
+description: Tạo video motion graphics dọc 1080x1920 dạng BẢN ĐỒ LỊCH SỬ (đế quốc, chiến tranh, lãnh thổ lan rộng, quả địa cầu) và các video lẻ không thuộc series nào, có nhân vật sticker SVG, giọng VoiceStudio, phụ đề đồng bộ, thumbnail khung đầu. Dùng khi người dùng gửi kịch bản dạng bảng (Thời gian / Hình ảnh / Lời đọc / Mạch nhân quả) cho chủ đề lịch sử, hoặc nhờ "làm video bản đồ", "video lịch sử", "làm video lẻ". Các series đã có skill riêng thì KHÔNG dùng skill này - tâm linh → tamlinh-video, kinh tế đời thường "Tiền trong túi bạn" → econ-video, "Xây kênh từ số 0" → xaykenh-video, "Mỗi ngày 1 nguyên tắc" và "Hiểu đúng về tóc" → card-video, truyện ma 16:9 → story-video.
 ---
 
 # Video motion graphics (dự án `motion-video/`)
 
 Dự án nằm ở `/Users/droppii/Documents/startup/motion-video` (Remotion 4, React → MP4). Đọc `motion-video/README.md` khi cần chi tiết về thư viện.
 Kết quả: `out/<slug>.mp4`, mở cho người dùng xem bằng `open`.
+
+**Chọn đúng skill trước** (mỗi dạng có skill riêng, gọn hơn, rẻ token hơn):
+
+| Dạng video | Skill |
+|---|---|
+| Tâm linh 2D giải thích hiện tượng | `tamlinh-video` |
+| Kinh tế đời thường "Tiền trong túi bạn" | `econ-video` |
+| "Xây kênh từ số 0" (nhân vật Minh) | `xaykenh-video` |
+| "Mỗi ngày 1 nguyên tắc", "Hiểu đúng về tóc" (thẻ canvas, config) | `card-video` |
+| Truyện ma / kể chuyện 2.5D 16:9 | `story-video` |
+| Chỉ viết kịch bản | `short-video-script-creator` |
+| **Bản đồ lịch sử, video lẻ** | **skill này** |
+
+Đăng ký composition: `python3 tools/register.py <slug> <Component>` (không cần mở `Root.tsx`).
 
 Luôn giao tiếp với người dùng bằng tiếng Việt. Chạy mọi lệnh dài (TTS, render) ở chế độ nền, rồi dùng `Monitor` với vòng `until` để chờ.
 

@@ -1,6 +1,6 @@
 # Tâm linh tông tối (giải thích hiện tượng)
 
-**Khung:** 9:16 · **Dài:** 40–60s · **Giọng:** 21c5900a, speed 1.1, gap 0.3 · **Skill:** motion-video · **Mẫu:** `DejaVuLaGi.tsx`, `ViaLaGi.tsx`, `NenNoHoaDen.tsx` · **Kế hoạch:** `content/series-plans/KE-HOACH-TAM-LINH-HIEN-TUONG.md`
+**Khung:** 9:16 · **Dài:** 40–60s · **Giọng:** 21c5900a, speed 1.1, gap 0.3 · **Skill:** tamlinh-video · **Mẫu:** `DejaVuLaGi.tsx`, `ViaLaGi.tsx`, `NenNoHoaDen.tsx` · **Kế hoạch:** `content/series-plans/KE-HOACH-TAM-LINH-HIEN-TUONG.md`
 
 ## Trông thế nào
 - Trời đêm xanh đen, trăng tròn, sương mù, viền tối; làng / rừng bóng đen; cửa sổ vàng ấm.

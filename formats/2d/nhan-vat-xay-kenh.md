@@ -1,6 +1,6 @@
 # 2D nhân vật — xây kênh, kinh tế đời thường
 
-**Khung:** 9:16 · **Dài:** 20–40s · **Giọng:** 196284c3, speed 1.2 · **Skill:** motion-video · **Mẫu:** `BanSanPhamRieng.tsx`, `TamTrenMuoi.tsx` (xây kênh); `GiaVang.tsx`, `BatPho.tsx` (Tiền trong túi bạn)
+**Khung:** 9:16 · **Dài:** 20–40s · **Giọng:** 196284c3, speed 1.2 · **Skill:** xaykenh-video (xây kênh), econ-video (Tiền trong túi bạn) · **Mẫu:** `BanSanPhamRieng.tsx`, `TamTrenMuoi.tsx` (xây kênh); `GiaVang.tsx`, `BatPho.tsx` (Tiền trong túi bạn)
 
 ## Trông thế nào
 - Phẳng, tươi, kiểu sticker; viền đen dày quanh mọi vật; chữ trắng/vàng viền đen.

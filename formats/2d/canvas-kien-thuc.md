@@ -1,6 +1,6 @@
 # Canvas giải thích nguyên tắc / kiến thức
 
-**Khung:** 9:16 · **Dài:** 40–60s · **Giọng:** 196284c3, speed 1.2 · **Skill:** motion-video · **Mẫu:** `QuyTac503020.tsx` (đỏ, nguyên tắc), `TocBet.tsx` (xanh, tóc) · **Kế hoạch:** `KE-HOACH-MOI-NGAY-1-NGUYEN-TAC.md`, `KE-HOACH-100-HIEU-DUNG-VE-TOC.md`
+**Khung:** 9:16 · **Dài:** 40–60s · **Giọng:** 196284c3, speed 1.2 · **Skill:** card-video (config `makeCardVideo`, Sonnet) · **Mẫu:** `TimeBlockingCfg.tsx` (config, nguyên tắc); bản viết tay cũ `QuyTac503020.tsx` (đỏ), `TocBet.tsx` (xanh, tóc) · **Kế hoạch:** `KE-HOACH-MOI-NGAY-1-NGUYEN-TAC.md`, `KE-HOACH-100-HIEU-DUNG-VE-TOC.md`
 
 ## Trông thế nào (V1 — giữ đúng)
 - Nền giấy kẻ ô + quầng màu loang.

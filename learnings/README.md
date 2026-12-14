@@ -52,6 +52,17 @@ Ghi lại những gì đã thử: cái gì hiệu quả, cái gì bị chê, s�
 
 ## Kỹ thuật / vận hành
 
+### Tối ưu token: skill theo dạng + dựng bằng config (2026-12-15)
+- **Chuyện:** mỗi video tốn nhiều lượt Claude. Phần tốn nhất: viết TSX 200–700 dòng, đọc thư viện lớn (`langStory.tsx` 106 KB, `Root.tsx` 61 KB),
+  xem ảnh ghép rồi sửa nhiều vòng, và nạp SKILL.md chung 23 KB mỗi lần. Đọc giọng, Whisper, Remotion render chạy trên máy, không tốn token.
+- **Vì sao:** một skill chung cho mọi dạng phải chứa mọi thứ; video viết tay lặp lại khung (mốc beat, camera, InfoBlock, Sfx) ở mỗi tập.
+- **Từ nay:**
+  - Mỗi dạng một skill nhỏ: `card-video`, `tamlinh-video`, `econ-video`, `xaykenh-video`, `story-video`, `motion-video` (bản đồ + lẻ).
+  - Thẻ canvas dựng bằng config `makeCardVideo` (`cardCfg.tsx`): tập 32 từ 205 → 105 dòng, khớp ảnh 100% với bản viết tay; bố cục tóc cũng khớp.
+  - Việc dạng config chạy Sonnet (`model: sonnet` trong frontmatter skill); Opus khi cần vẽ hình / viết thư viện mới.
+  - Đăng ký composition bằng `tools/register.py`, không mở `Root.tsx`. Không đọc nguyên file thư viện, tra props bằng `grep`.
+  - Ưu tiên người dùng tự xem video / `npx remotion studio` rồi báo lỗi theo giây, thay vì để Claude soát ảnh ghép nhiều vòng.
+
 - **Render 1 tiếng bị chê** (2026-12-09): truyện ma 4:40 chỉ chạy 1 nhân → giữ ~3 phút, 720p, `--concurrency=100%`.
 - **Máy ngủ làm treo TTS / render:** bọc lệnh dài bằng `caffeinate -i`.
 - **Trùng slug ghi đè video cũ:** kiểm tra slug / component chưa tồn tại trước khi tạo.

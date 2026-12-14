@@ -4,8 +4,12 @@ Repo này là kho skill + hướng dẫn làm video ngắn. Luôn trả lời ng
 
 ## Khi được nhờ LÀM video
 Mở skill phù hợp và làm theo nó:
-- Video dọc motion graphics (bản đồ, kinh tế, xây kênh, tâm linh, canvas kiến thức) → `skills/motion-video/SKILL.md`
+- Thẻ canvas "Mỗi Ngày 1 Nguyên Tắc", "Hiểu Đúng Về Tóc" → `skills/card-video/SKILL.md`
+- Tâm linh 2D dọc → `skills/tamlinh-video/SKILL.md`
+- Kinh tế đời thường "Tiền trong túi bạn" → `skills/econ-video/SKILL.md`
+- "Xây Kênh Từ Số 0" (nhân vật Minh) → `skills/xaykenh-video/SKILL.md`
 - Truyện ma / kể chuyện 2.5D 16:9 → `skills/story-video/SKILL.md`
+- Bản đồ lịch sử, video lẻ → `skills/motion-video/SKILL.md`
 - Chỉ viết kịch bản → `skills/short-video-script-creator/SKILL.md`
 Trước khi viết kịch bản, đọc `learnings/README.md` và thẻ dạng video trong `formats/` tương ứng.
 Máy không có dự án `motion-video/` → dùng kit tự chứa `kits/motion-video-2d/MOTION-VIDEO-KIT.md`.

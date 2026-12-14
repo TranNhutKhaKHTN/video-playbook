@@ -12,7 +12,11 @@ video-playbook/
 ├── AGENTS.md / CLAUDE.md  ← hướng dẫn cho AI khi làm việc TRONG repo này
 │
 ├── skills/                ← skill định dạng SKILL.md (Claude Code / Codex dùng trực tiếp)
-│   ├── motion-video/            dựng video dọc motion graphics (Remotion)
+│   ├── card-video/              thẻ canvas giải thích (nguyên tắc, tóc) — dạng config, Sonnet
+│   ├── tamlinh-video/           tâm linh 2D dọc tông tối
+│   ├── econ-video/              kinh tế đời thường "Tiền trong túi bạn"
+│   ├── xaykenh-video/           "Xây Kênh Từ Số 0" (nhân vật Minh)
+│   ├── motion-video/            bản đồ lịch sử + video lẻ (+ card-config.md)
 │   ├── story-video/             truyện ma / kể chuyện 2.5D 16:9
 │   ├── short-video-script-creator/  viết & tối ưu kịch bản video ngắn
 │   └── _template/               khung để tạo skill mới
@@ -40,7 +44,11 @@ video-playbook/
 
 | Muốn… | Xem |
 |---|---|
-| Làm video dọc motion graphics | [skills/motion-video](skills/motion-video/SKILL.md) |
+| Làm video thẻ canvas (nguyên tắc, tóc) | [skills/card-video](skills/card-video/SKILL.md) |
+| Làm video tâm linh 2D | [skills/tamlinh-video](skills/tamlinh-video/SKILL.md) |
+| Làm video kinh tế đời thường | [skills/econ-video](skills/econ-video/SKILL.md) |
+| Làm video Xây kênh (Minh) | [skills/xaykenh-video](skills/xaykenh-video/SKILL.md) |
+| Làm video bản đồ lịch sử / video lẻ | [skills/motion-video](skills/motion-video/SKILL.md) |
 | Làm truyện ma / kể chuyện 16:9 | [skills/story-video](skills/story-video/SKILL.md) |
 | Viết kịch bản | [skills/short-video-script-creator](skills/short-video-script-creator/SKILL.md) |
 | Gửi bộ làm video cho người khác | [kits/motion-video-2d/MOTION-VIDEO-KIT.md](kits/motion-video-2d/MOTION-VIDEO-KIT.md) |

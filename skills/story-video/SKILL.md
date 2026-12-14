@@ -1,5 +1,6 @@
 ---
 name: story-video
+model: sonnet
 description: Làm video KỂ CHUYỆN 2.5D (truyện ma, truyện tâm linh, "chuyện làng") khung 16:9 dài 2–3 phút. Nhân vật sticker đầu vuông viền trắng, nền nhiều lớp có thị sai và camera đẩy, ma trong mờ / ma nước / ma lai, thẻ minh hoạ phẳng, cú hù (rung + chớp + boom), giọng VoiceStudio, phụ đề đồng bộ, thumbnail ở khung đầu. Dựng bằng CẤU HÌNH (mỗi cảnh 1–3 dòng) trên motion-video/src/lib/langStory.tsx. Dùng khi người dùng nhờ "làm video truyện ma", "kể chuyện tâm linh", "làm truyện về ma X", "làm video giống Bến Đá / Vòng chỉ đỏ / Sổ nợ", "video chuyện làng 2D", hoặc gửi link video hoạt hình kể chuyện và muốn làm tương tự.
 ---
 
